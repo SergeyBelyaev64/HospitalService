@@ -1,0 +1,50 @@
+﻿<Window x:Class="HospitalService.Views.RegisterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HospitalService.Views"
+        mc:Ignorable="d"
+    Title="Регистрация" Width="400" Height="500" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" Background="#F0F7FF">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Регистрация нового сотрудника" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+        <StackPanel Grid.Row="1" Margin="0,0,0,10">
+            <TextBlock Text="Логин*"/>
+            <TextBox x:Name="txtUsername"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Margin="0,0,0,10">
+            <TextBlock Text="Пароль*"/>
+            <PasswordBox x:Name="txtPassword"/>
+        </StackPanel>
+        <StackPanel Grid.Row="3" Margin="0,0,0,10">
+            <TextBlock Text="Подтверждение*"/>
+            <PasswordBox x:Name="txtConfirm"/>
+        </StackPanel>
+        <StackPanel Grid.Row="4" Margin="0,0,0,10">
+            <TextBlock Text="ФИО*"/>
+            <TextBox x:Name="txtFullName"/>
+        </StackPanel>
+        <StackPanel Grid.Row="5" Margin="0,0,0,10">
+            <TextBlock Text="Должность"/>
+            <TextBox x:Name="txtPosition"/>
+        </StackPanel>
+        <StackPanel Grid.Row="6" Margin="0,0,0,10">
+            <TextBlock Text="Email"/>
+            <TextBox x:Name="txtEmail"/>
+        </StackPanel>
+        <StackPanel Grid.Row="7" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+            <Button Content="Зарегистрировать" Width="120" Click="BtnRegister_Click" Background="#10B981" Foreground="White" Height="57"/>
+            <Button Content="Отмена" Width="120" Click="BtnCancel_Click" Margin="10,0,0,0" Height="57"/>
+        </StackPanel>
+    </Grid>
+</Window>
